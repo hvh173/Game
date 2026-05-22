@@ -1,0 +1,13 @@
+fileFormatVersion: 2
+guid: 40779f060b9f1544da2c82a483b18506
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - chiaKhoaData: {fileID: 11400000, guid: 0f93de04cfb569f4996762e469dfe858, type: 2}
+  - bossLevel1Prefab: {fileID: 7454156168439015007, guid: 29a6e4ca8dee76a478d4d1982b7e1a7e, type: 3}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

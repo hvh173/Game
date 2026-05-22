@@ -1,0 +1,13 @@
+fileFormatVersion: 2
+guid: cb1d081c7d0105443b6d3a389490f388
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - diaCD: {fileID: 11400000, guid: a4a86676b34d1ee458f41f0cd46ce20f, type: 2}
+  - quaiVatLaoGayPrefab: {fileID: 1093898829526969674, guid: 18708aed72da6124f9fb6307b5532d8d, type: 3}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
